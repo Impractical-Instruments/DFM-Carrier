@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Daisy-Boards")(type "KiCad")(uri "${KIPRJMOD}/lib/Daisy-Boards.pretty")(options "")(descr "Electrosmith Daisy boards"))
+)

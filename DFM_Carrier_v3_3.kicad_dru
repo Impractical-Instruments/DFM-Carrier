@@ -1,0 +1,6 @@
+(version 1)
+
+# GND pads are also tied in by routed tracks, so one thermal spoke into the pour is fine
+(rule "GND thermal spokes"
+  (condition "A.NetName == 'GND'")
+  (constraint min_resolved_spokes 1))
