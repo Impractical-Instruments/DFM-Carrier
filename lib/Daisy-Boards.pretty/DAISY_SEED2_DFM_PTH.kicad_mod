@@ -2618,5 +2618,16 @@
 		(thermal_bridge_angle 0)
 		(uuid "aed27d8a-bfa7-4231-a642-7205e7dca74e")
 	)
+	(fp_rect
+		(start -0.25 -28.25)
+		(end 55.5 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5d3c1a8e-6f0b-4c3e-9a51-2b7f0e4d8c11")
+	)
 	(embedded_fonts no)
 )

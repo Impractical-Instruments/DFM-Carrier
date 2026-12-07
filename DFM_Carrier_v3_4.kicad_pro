@@ -646,8 +646,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "DFM_Carrier_v3_3.kicad_sch",
-        "name": "DFM_Carrier_v3_3",
+        "filename": "DFM_Carrier_v3_4.kicad_sch",
+        "name": "DFM_Carrier_v3_4",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
