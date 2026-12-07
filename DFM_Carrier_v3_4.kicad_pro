@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "DFM_Carrier_v3_3.kicad_pro",
+    "filename": "DFM_Carrier_v3_4.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -654,7 +654,12 @@
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "b645e566-757d-58c2-b022-08a4e740fe67",
+      "Root"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
