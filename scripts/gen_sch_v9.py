@@ -187,7 +187,7 @@ notes = [
     "4. LINE OUT J9: the + leg of each differential output through 10u (blocks the ~2.5 V bias) and 1k; 100k bleed keeps the jack at 0 V DC.",
     "    Single-ended level is 1 Vrms at 0 dBFS (half the differential swing). The 1k limits what a mono plug or headphones can load the shared + leg with.",
     "5. DIFF OUT J13 (3.5 mm screw terminal), top to bottom R- R+ L+ L-, 100R (R7-R10) in every leg: for amps with A+/A- inputs.",
-    "6. Power: 7-15 V into J1 (+ = pin 1); D1 blocks a reversed supply. The codec needs VIN >= 6.1 V; USB alone runs the MCU, sensors and sockets only.",
+    "6. Power: 9 V or 12 V DC into J1 (+ = pin 1); D1 blocks a reversed supply. The codec needs VIN >= 6.1 V (module max 15 V); USB alone runs the MCU, sensors and sockets only.",
     "7. U1 = all five DFM sockets: fit 5x Amphenol 20021311-00010T4LF; solder with the module plugged in.",
     "",
     "DNP PARTS - what they are for:",

@@ -33,3 +33,6 @@ fp-info-cache
 # Generator output and Python caches
 build/
 __pycache__/
+
+# KiCad local history snapshots (nested git repo)
+.history/

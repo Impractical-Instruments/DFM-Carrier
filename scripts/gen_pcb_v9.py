@@ -148,12 +148,12 @@ for p in j13.Pads():                 # terminal labels beside each screw, from t
     text({"1": "R-", "2": "R+", "3": "L+", "4": "L-"}[p.GetNumber()], 10.0, py, 0.9, h="left")
 text("DAISY SEED2 DFM CARRIER v0.3.4", 31.5, 40.5, 1.0, h="left", bold=True)
 text("Impractical Instruments", 31.5, 42.4, 0.8, h="left")
-text("VIN 7-15V into J1 (audio needs it)\n* = 3V3 max, not 5V tolerant\nPin tables on the back", 31.5, 45.0, 0.8, h="left", v="top")
+text("* = 3V3 max", 31.5, 44.0, 0.8, h="left", v="top")
 j1 = next(f for f in b.GetFootprints() if f.GetReference() == "J1")
 for p in j1.Pads():                  # J1: polarity above each screw, title above the body
     px, py = (pcbnew.ToMM(v) for v in p.GetPosition())
     text({"1": "+", "2": "GND"}[p.GetNumber()], px, 62.4, 0.9, bold=True)
-text("VIN 7-15V", 89.75, 60.6, 0.8, bold=True)
+text("VIN 9V or 12V", 89.75, 60.6, 0.8, bold=True)
 
 # ---------------- back silk: full pin tables (Daisy pin names) ----------------
 # anchors (mirrored text grows towards -x); chosen to stay clear of the DFM's through-hole banks
@@ -166,8 +166,8 @@ for ref, (x0, y0) in TABLES.items():
     for s, dx in ((t1, 0), (t2, -12.5)):
         text(s, x0 + dx, y0 + 1.5, 0.8, pcbnew.B_SilkS, h="left", v="top")
 text("J13 DIFF OUT R- R+ L+ L-, 100R/leg\n  (DFM D7 D6 D5 D4)\nJ9 LINE OUT: + legs via 10u/1k\nJ8 LINE IN: ESD, 1k -> DFM D1/D2\n"
-     "R11/R12 DNP: 1k = -6 dB (+4 dBu)\nR40/R41 DNP: 4.7k I2C pull-ups\n  for sensors without their own\n"
-     "J1 VIN 7-15V; J6 = 3V3 out only", 98.0, 44.0, 0.8, pcbnew.B_SilkS, h="left", v="top")
+     "R11/R12 DNP: 1k = -6 dB (+4 dBu)\nR40/R41 DNP: 4.7k I2C pull-ups\n"
+     "J1 VIN 9V or 12V; J6 = 3V3 out only", 98.0, 44.0, 0.8, pcbnew.B_SilkS, h="left", v="top")
 
 # ---------------- GND pours, both layers (filled after routing) ----------------
 for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
