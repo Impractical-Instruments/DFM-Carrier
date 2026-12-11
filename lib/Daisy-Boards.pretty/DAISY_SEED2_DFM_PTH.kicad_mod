@@ -1955,19 +1955,6 @@
 			)
 		)
 	)
-	(fp_text user "Solder on this side"
-		(at 51.87 -1.17 0)
-		(unlocked yes)
-		(layer "B.SilkS")
-		(uuid "d329768a-0a21-4cfe-a449-ff1c5f8261e7")
-		(effects
-			(font
-				(size 0.747776 0.747776)
-				(thickness 0.065024)
-			)
-			(justify left bottom mirror)
-		)
-	)
 	(pad "A1" thru_hole roundrect
 		(at 53.54 -3.365 180)
 		(size 1.0668 1.0668)

@@ -129,8 +129,8 @@ for ref, (name, side, rows, pins) in HEADERS.items():
         f"Connector_PinSocket_2.54mm:PinSocket_2x{rows:02d}_P2.54mm_Vertical",
         {str(i + 1): n for i, n in enumerate(pins)}, side)
 
-# ---------- power: J1 screw terminal (7-15 V) -> SS34 (reverse-polarity block) -> VIN, 47u bulk ----------
-add("J1", "Connector:Screw_Terminal_01x02", "VIN 7-15V + -",
+# ---------- power: J1 screw terminal (9 V or 12 V DC) -> SS34 (reverse-polarity block) -> VIN, 47u bulk ----------
+add("J1", "Connector:Screw_Terminal_01x02", "VIN 9V or 12V + -",
     "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal", {"1": "VIN_IN", "2": G}, "power")
 add("D1", "Device:D_Schottky", "SS34", "Diode_SMD:D_SMA", {"1": "VIN", "2": "VIN_IN"}, "power")
 add("C1", "Device:C_Polarized", "47u 25V electrolytic", "Capacitor_SMD:CP_Elec_6.3x7.7", {"1": "VIN", "2": G}, "power")

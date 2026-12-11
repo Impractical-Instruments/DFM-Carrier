@@ -126,7 +126,7 @@ Outputs only. Turned 180°, 3V3_D and 3V3_A swap, which is harmless: both are 3.
 
 | Pin | Signal |
 |---|---|
-| 1 (+) | VIN_IN, 7–15 V |
+| 1 (+) | VIN_IN, 9 V or 12 V DC |
 | 2 | GND |
 
 ### Audio end (left edge)
@@ -176,7 +176,7 @@ See `net_report.csv` for per-net lengths, widths and via counts.
 
 ## Power
 
-- Feed 7–15 V into J1 (+ on pin 1). The path is SS34 (D1) → DFM VIN, with a 47 µF electrolytic (C1) to damp hot-plug ringing. D1 also blocks a reversed supply.
+- Feed 9 V or 12 V DC into J1 (+ on pin 1). The module accepts 6.1–15 V, but 9 or 12 V keeps the codec running and leaves margin below its 15 V maximum. The path is SS34 (D1) → DFM VIN, with a 47 µF electrolytic (C1) to damp hot-plug ringing. D1 also blocks a reversed supply.
 - The codec needs VIN ≥ 6.1 V. USB alone runs the MCU, sensors and sockets only.
 
 ## BOM (27 fitted parts + 4 DNP)
